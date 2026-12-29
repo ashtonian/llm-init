@@ -37,7 +37,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: ashtonian/go-ci-actions@08c90cf92313762d7c2a1d85f665403ee3f53c0f # v1.8.0
+      - uses: ashtonian/go-ci-actions@c63d9571ed124c72721f9cbc026e75de9280e5fb # v1.24.0
         with:
           go-version: stable
       - name: Shell syntax

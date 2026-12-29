@@ -19,7 +19,7 @@ jobs:
           persist-credentials: false
           fetch-depth: 0
 
-      - uses: ashtonian/go-ci-actions@470279e1ff775269324ca13b0aaaf7211951215e # v1.0.1
+      - uses: ashtonian/go-ci-actions@c63d9571ed124c72721f9cbc026e75de9280e5fb # v1.24.0
         with:
           go-version-file: go.mod
 
